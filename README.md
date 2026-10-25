@@ -1,1 +1,1 @@
-# geefinity-releases
+# streamtik-releases
